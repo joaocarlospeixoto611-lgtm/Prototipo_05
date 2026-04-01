@@ -1,0 +1,30 @@
+header{
+border: 2px solid #BD081C;
+background-color: #FFC8AE;
+color: #fff;
+}
+nav{
+border: 2px solid #598527;
+background-color: #E0FFA8;
+}
+main{ 
+border: 2px solid #BD081C;
+background-color: #FFC8AE;
+}
+main {
+border: 2px solid #464646;
+background-color: #DDDDDD;
+}
+section{
+border: 2px solid #0F62A4;
+background-color: #CCFFFF;
+}
+footer{
+border: 2px solid #BD081C;
+background-color: #FFC8AE;
+color: #fff;
+}
+nav ul{
+background-color: #598527;
+background-color: #E0FFA8;
+} 
